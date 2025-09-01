@@ -1,0 +1,20 @@
+[
+  {
+    "id": "972763f6-7a58-4550-9598-cedeb18bb002",
+    "nombre": "Benito",
+    "edad": "2 años",
+    "animal": "perro",
+    "color": "blanco",
+    "enfermedad": "vomitos",
+    "timestamp": "2025-09-01T01:42:01.497Z"
+  },
+  {
+    "id": "c6f92930-f3f0-4fd4-bbac-561c4e745ba5",
+    "nombre": "Benito",
+    "edad": "2 años",
+    "animal": "perro",
+    "color": "blanco",
+    "enfermedad": "vomitos",
+    "timestamp": "2025-09-01T01:43:47.381Z"
+  }
+]

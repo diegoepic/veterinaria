@@ -1,0 +1,16 @@
+{
+  "name": "veterinaria-cli",
+  "version": "1.0.0",
+  "description": "vVeterinariaJS",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js leer",
+    "leer": "node index.js leer",
+    "registrar": "node index.js registrar",
+    "help": "node index.js ayuda"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "license": "MIT"
+}
